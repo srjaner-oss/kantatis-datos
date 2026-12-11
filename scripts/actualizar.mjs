@@ -49,7 +49,8 @@ async function spotify() {
 
 // ---------- 1. Canciones nuevas desde Spotify ----------
 const porAlbum = new Map(cat.canciones.map(x => [x.al, x]));
-const sp = await spotify().catch(e => { console.error('Spotify falló:', e.message); return null; });
+let fallo = false;
+const sp = await spotify().catch(e => { console.error('Spotify falló:', e.message); fallo = true; return null; });
 if (sp) {
   for (const a of sp.albums) {
     if (porAlbum.has(a.id)) continue;
@@ -111,7 +112,9 @@ for (const x of cat.canciones) {
 }
 
 // ---------- 5. Guardar solo si cambió ----------
-if (JSON.stringify({ ...cat, actualizado: null }) === antes) { log('Sin cambios.'); process.exit(0); }
+// Si Spotify falló, la tarea termina en error para que GitHub avise por correo (igual guarda lo demás).
+if (fallo) process.exitCode = 1;
+if (JSON.stringify({ ...cat, actualizado: null }) === antes) { log('Sin cambios.'); process.exit(process.exitCode || 0); }
 cat.actualizado = new Date().toISOString();
 await writeFile(ARCHIVO, JSON.stringify(cat, null, 1) + '\n');
 log('Catálogo actualizado. Lanzamiento:', cat.lanzamiento, '· Misa:', cat.misa.map(z => z.m + '=' + z.id).join(', '));

@@ -26,7 +26,9 @@ jobs:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
         run: node scripts/actualizar.mjs
+      # Guarda lo que haya cambiado aunque Spotify falle; la tarea igual queda en rojo para avisar.
       - name: Guardar cambios
+        if: always()
         run: |
           if git diff --quiet; then echo "Sin cambios"; exit 0; fi
           git config user.name "github-actions[bot]"
