@@ -40,7 +40,7 @@ async function spotify() {
     body: 'grant_type=client_credentials',
   }).then(r => r.json());
   if (!tk.access_token) throw new Error('Spotify no entregó token: ' + JSON.stringify(tk));
-  const get = u => fetch(u, { headers: { Authorization: 'Bearer ' + tk.access_token } }).then(r => { if (!r.ok) throw new Error(`Spotify ${r.status} ${u}`); return r.json(); });
+  const get = u => fetch(u, { headers: { Authorization: 'Bearer ' + tk.access_token } }).then(async r => { if (!r.ok) throw new Error(`Spotify ${r.status} ${u} ${await r.text()}`); return r.json(); });
   const albums = [];
   let u = `https://api.spotify.com/v1/artists/${ARTISTA}/albums?include_groups=album,single&market=CO&limit=50`;
   while (u) { const p = await get(u); albums.push(...p.items); u = p.next; }
