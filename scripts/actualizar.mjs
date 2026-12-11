@@ -44,6 +44,7 @@ async function spotify() {
   const albums = [];
   let u = `https://api.spotify.com/v1/artists/${ARTISTA}/albums?include_groups=album,single&market=CO&limit=10`;
   while (u) { const p = await get(u); albums.push(...p.items); u = p.next; }
+  log(`Spotify: ${albums.length} lanzamientos.`);
   return { albums, get };
 }
 
