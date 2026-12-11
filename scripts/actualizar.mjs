@@ -74,6 +74,7 @@ if (sp) {
 // ---------- 2. Videos de YouTube ----------
 const subidas = await rss(`https://www.youtube.com/feeds/videos.xml?channel_id=${CANAL}`).catch(e => { console.error(e.message); return []; });
 const buscar = titulo => { const n = norm(nombreYT(titulo)); return cat.canciones.find(x => norm(full(x)) === n) || cat.canciones.find(x => norm(x.t) === n && !x.s); };
+log(`YouTube: ${subidas.length} videos recientes en el canal.`);
 for (const v of subidas) {
   if (v.link.includes('/shorts/') || /#shorts/i.test(v.titulo)) continue;
   const x = buscar(v.titulo);
@@ -87,6 +88,7 @@ for (const v of subidas) {
 
 // ---------- 3. Línea de la Misa desde la playlist del domingo ----------
 const domingo = await rss(`https://www.youtube.com/feeds/videos.xml?playlist_id=${PLAYLIST_DOMINGO}`).catch(e => { console.error(e.message); return null; });
+log(`Playlist del domingo: ${domingo ? domingo.length : 0} canciones.`);
 if (domingo && domingo.length) {
   const misa = [];
   for (const v of domingo) {
