@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T20:31:51.835Z",
+ "actualizado": "2026-12-16T20:22:22.847Z",
  "lanzamiento": "mirame",
  "textos": {
   "mirame": {
@@ -141,8 +141,7 @@
    "g": "misa",
    "fijo": 1,
    "ytt": "Vienes aquí, Señor | Kantátis | Canto de Comunión para Adviento",
-   "lab": "Canto de Comunión para Adviento",
-   "nuevo": 1
+   "lab": "Canto de Comunión para Adviento"
   },
   {
    "id": "ven",
@@ -156,8 +155,7 @@
    "g": "misa",
    "fijo": 1,
    "ytt": "Ven, Señor (Despierta El Alma) | Kantátis | Canto de Entrada para Adviento",
-   "lab": "Canto de Entrada para Adviento",
-   "nuevo": 1
+   "lab": "Canto de Entrada para Adviento"
   },
   {
    "id": "recibe",
@@ -170,8 +168,7 @@
    "g": "misa",
    "fijo": 1,
    "ytt": "Recibe, Señor, Nuestra Vida | Kantátis | Canto de Ofertorio para Adviento",
-   "lab": "Canto de Ofertorio para Adviento",
-   "nuevo": 1
+   "lab": "Canto de Ofertorio para Adviento"
   },
   {
    "id": "maria",
@@ -184,8 +181,7 @@
    "g": "mariana",
    "fijo": 1,
    "ytt": "María, Mujer De La Espera | Kantátis | Canto de Salida para Adviento",
-   "lab": "Canto de Salida para Adviento",
-   "nuevo": 1
+   "lab": "Canto de Salida para Adviento"
   },
   {
    "id": "todo",
