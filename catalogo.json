@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-16T20:22:22.847Z",
- "lanzamiento": "mirame",
+ "actualizado": "2026-12-18T16:52:05.731Z",
+ "lanzamiento": "nochedepaz",
  "textos": {
   "mirame": {
    "tag": "Canto mariano",
@@ -42,6 +42,16 @@
   }
  ],
  "canciones": [
+  {
+   "id": "nochedepaz",
+   "t": "Noche De Paz",
+   "d": "2026-12-17",
+   "al": "77NSvoaDwcjHDGmKDSHpOd",
+   "tr": "5xoYodCIY0RUBrFfv2CY0r",
+   "c": "ab67616d0000b273c3e045e5022679d5b9dd9222",
+   "g": "oracion",
+   "nuevo": 1
+  },
   {
    "id": "mirame",
    "t": "Mírame, Madre",
