@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T15:57:53.302Z",
+ "actualizado": "2026-12-21T20:21:24.622Z",
  "lanzamiento": "nochedepaz",
  "textos": {
   "mirame": {
@@ -9,10 +9,6 @@
  },
  "misa": [
   {
-   "m": "entrada",
-   "id": "ven"
-  },
-  {
    "m": "piedad",
    "id": "piedadtjv"
   },
@@ -21,24 +17,12 @@
    "id": "aleluyatjv"
   },
   {
-   "m": "ofertorio",
-   "id": "recibe"
-  },
-  {
    "m": "santo",
    "id": "santotjv"
   },
   {
    "m": "cordero",
    "id": "corderotjv"
-  },
-  {
-   "m": "comunion",
-   "id": "vienes"
-  },
-  {
-   "m": "salida",
-   "id": "maria"
   }
  ],
  "canciones": [
