@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-22T18:04:49.328Z",
- "lanzamiento": "nochedepaz",
+ "actualizado": "2026-12-24T17:50:50.044Z",
+ "lanzamiento": "hoynoshanacidoelsalvador",
  "textos": {
   "mirame": {
    "tag": "Canto mariano",
@@ -17,15 +17,49 @@
    "id": "aleluyatjv"
   },
   {
+   "m": "ofertorio",
+   "id": "recibediosemmanuel"
+  },
+  {
    "m": "santo",
    "id": "santotjv"
   },
   {
    "m": "cordero",
    "id": "corderotjv"
+  },
+  {
+   "m": "salida",
+   "id": "hoynoshanacidoelsalvador"
   }
  ],
  "canciones": [
+  {
+   "id": "hoynoshanacidoelsalvador",
+   "t": "Hoy Nos Ha Nacido El Salvador",
+   "d": "2026-12-24",
+   "al": "4lXJYzWue006Q0YormUEGg",
+   "tr": "5gX4FNrhSSsUE5wWB2SkRY",
+   "c": "ab67616d0000b27318e813fefbf31de69cbaec1f",
+   "g": "misa",
+   "yt": "-2CHY3BSOXU",
+   "ytt": "Hoy Nos Ha Nacido El Salvador | Canto de salida para Navidad | KANTÁTIS ",
+   "lab": "Canto de salida para Navidad",
+   "nuevo": 1
+  },
+  {
+   "id": "recibediosemmanuel",
+   "t": "Recibe, Dios, Emmanuel",
+   "d": "2026-12-24",
+   "al": "41GvMf1O1LWx3Nga0GXKAK",
+   "tr": "7lleWIoMFJqoXqi2J4CSQP",
+   "c": "ab67616d0000b273ce577f6828d8605c42891006",
+   "g": "misa",
+   "yt": "_QlpfLTYbKI",
+   "ytt": "Recibe, Dios, Emmanuel | Canto de ofertorio para Navidad | KANTÁTIS",
+   "lab": "Canto de ofertorio para Navidad",
+   "nuevo": 1
+  },
   {
    "id": "nochedepaz",
    "t": "Noche De Paz",
