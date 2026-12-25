@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:50:50.044Z",
+ "actualizado": "2026-12-25T17:52:09.216Z",
  "lanzamiento": "hoynoshanacidoelsalvador",
  "textos": {
   "mirame": {
@@ -61,6 +61,26 @@
    "nuevo": 1
   },
   {
+   "id": "cantemoshoyalsalvador",
+   "t": "Cantemos Hoy Al Salvador",
+   "d": "2026-12-24",
+   "al": "3aNTRDDpPhAZ48OvYhnlRP",
+   "tr": "7cx1gDpaFLmfdfGM32Jo53",
+   "c": "ab67616d0000b2733eefe2f3c07a84a1471265da",
+   "g": "oracion",
+   "nuevo": 1
+  },
+  {
+   "id": "hoylaiglesianoscongrega",
+   "t": "Hoy La Iglesia Nos Congrega",
+   "d": "2026-12-24",
+   "al": "2gGl53pJSuGcsoT7zk33ZV",
+   "tr": "34KFglOH0c4CX75VaBXMkn",
+   "c": "ab67616d0000b2738a69894f805570707cc5d8e7",
+   "g": "oracion",
+   "nuevo": 1
+  },
+  {
    "id": "nochedepaz",
    "t": "Noche De Paz",
    "d": "2026-12-17",
@@ -111,8 +131,7 @@
    "g": "mariana",
    "fijo": 1,
    "ytt": "Llena De Gracia, María | Kantátis | Canto a la Inmaculada Concepción",
-   "lab": "Canto a la Inmaculada Concepción",
-   "nuevo": 1
+   "lab": "Canto a la Inmaculada Concepción"
   },
   {
    "id": "aleluyatjv",
@@ -126,8 +145,7 @@
    "g": "misa",
    "fijo": 1,
    "ytt": "Aleluya (TJV) | Kantátis",
-   "lab": "",
-   "nuevo": 1
+   "lab": ""
   },
   {
    "id": "piedadtjv",
